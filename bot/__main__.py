@@ -1,4 +1,5 @@
 """Point d'entrée : `python -m bot`."""
+
 from bot.client import run
 
 if __name__ == "__main__":

@@ -1,4 +1,5 @@
 """Création et démarrage du bot."""
+
 import logging
 import pkgutil
 
@@ -13,7 +14,9 @@ log = logging.getLogger("collabot")
 
 class CollaBot(commands.Bot):
     def __init__(self, settings: Settings) -> None:
-        super().__init__(command_prefix=commands.when_mentioned, intents=discord.Intents.default())
+        super().__init__(
+            command_prefix=commands.when_mentioned, intents=discord.Intents.default()
+        )
         self.settings = settings
 
     async def setup_hook(self) -> None:
@@ -35,6 +38,8 @@ class CollaBot(commands.Bot):
 
 
 def run() -> None:
-    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+    logging.basicConfig(
+        level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s"
+    )
     settings = load_settings()
     CollaBot(settings).run(settings.token, log_handler=None)
