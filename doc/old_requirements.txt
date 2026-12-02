@@ -1,0 +1,11 @@
+flet
+flet-audio
+flet-cli
+flet-desktop
+pymox_kit
+toml
+
+google-api-python-client
+google-auth
+python-dotenv
+pytest

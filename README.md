@@ -55,6 +55,8 @@ Personne ne sait tout ça au départ.
 - Python avec [discord.py](https://discordpy.readthedocs.io/).
 - Une grosse évolution en tête ? Ouvre d'abord une issue pour en discuter.
 
+
+
 ## Les relectures
 
 Chaque PR est relue avant d'être fusionnée. Ce n'est pas un examen : on t'explique ce qui peut être amélioré, et pourquoi. Qu'on te demande des changements, c'est normal, ça arrive à tout le monde.
