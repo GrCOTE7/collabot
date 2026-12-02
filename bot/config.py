@@ -1,4 +1,5 @@
 """Configuration chargée depuis les variables d'environnement (.env)."""
+
 import os
 from dataclasses import dataclass
 
