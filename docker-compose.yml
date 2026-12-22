@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  collabot:
+    build: .
+    container_name: collabot
+    restart: always
+    env_file:
+      - .env
+    volumes:
+      # Optionnel : monter le .env si tu préfères le gérer depuis l'hôte
+      # - ./.env:/app/.env:ro
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
