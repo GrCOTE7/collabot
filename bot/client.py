@@ -14,9 +14,9 @@ log = logging.getLogger("collabot")
 
 class CollaBot(commands.Bot):
     def __init__(self, settings: Settings) -> None:
-        super().__init__(
-            command_prefix=commands.when_mentioned, intents=discord.Intents.default()
-        )
+        intents = discord.Intents.default()
+        intents.members = True
+        super().__init__(command_prefix=commands.when_mentioned, intents=intents)
         self.settings = settings
 
     async def setup_hook(self) -> None:
