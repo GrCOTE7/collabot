@@ -64,6 +64,14 @@ Chaque PR est relue avant d'être fusionnée. Ce n'est pas un examen : on t'expl
 - Bienveillance d'abord : on a tous débuté.
 - Jamais de secret (token, mot de passe, clé) dans le code.
 
+## Contributeurs
+
+Un grand merci à tous ceux qui contribuent au projet !
+
+| Contributeur | Contribution |
+|---|---|
+| [MrLeMal](https://github.com/MrLeMal) | 🎉 Cog `welcome` — message de bienvenue automatiques lors de l'arrivée d'un membre |
+
 ## Ressources
 
 - Présentation sur [le site devhub](https://devhub-community.fr/articles/collabot-bot-discord-collaboratif/)
