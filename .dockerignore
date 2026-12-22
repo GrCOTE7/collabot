@@ -1,0 +1,31 @@
+# Ignore les fichiers Python non essentiels
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environnement virtuel
+.venv/
+.venv.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Documentation
+doc/
