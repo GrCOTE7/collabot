@@ -8,7 +8,7 @@ Coincé quelque part ? Utilise un des moyens ci-dessous pour résoudre SEUL ton 
 
 ## 1. La doc si possible Officielle du 'truc' qui te pose problème ou l'**IA**
 
-Ce bon vieux 'Google reste ton ami' pour trouver la doc, ou n'importe quelle IA saura aussi t'y aider.
+Ce bon vieux 'Google reste ton ami' pour trouver la doc, et n'importe quelle IA saura aussi t'y aider.
 
 Mais attention à cette dernière: Car elle peut faire beaucoup + et ne lui demande pas : "mon script bugue, corrige cela !"
 
