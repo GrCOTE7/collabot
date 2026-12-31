@@ -22,11 +22,14 @@ FROM python:3.14-slim
 
 WORKDIR /app
 
+# Installe uv via le script officiel (nécessaire pour la CMD)
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
+
 # Hérite les dépendances du builder
 COPY --from=builder /app/.venv /app/.venv
 
 # Ajoute le venv au PATH
-ENV PATH="/app/.venv/bin:$PATH"
+ENV PATH="/app/.venv/bin:/usr/local/bin:$PATH"
 
 # Variables d'environnement
 ENV PYTHONUNBUFFERED=1
@@ -39,4 +42,4 @@ COPY --from=builder /app/bot ./bot
 EXPOSE 8080
 
 # Commande de démarrage du bot
-CMD ["uv", "run", "py", "-m", "bot"]
+CMD ["python", "-m", "bot"]

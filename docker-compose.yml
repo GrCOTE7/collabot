@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   collabot:
     build: .
@@ -7,9 +5,7 @@ services:
     restart: always
     env_file:
       - .env
-    volumes:
-      # Optionnel : monter le .env si tu préfères le gérer depuis l'hôte
-      # - ./.env:/app/.env:ro
+    volumes: []
     logging:
       driver: "json-file"
       options:
