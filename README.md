@@ -56,7 +56,7 @@ Personne ne sait tout ça au départ.
 - Python avec [discord.py](https://discordpy.readthedocs.io/).
 - Une grosse évolution en tête ? Ouvre d'abord une issue pour en discuter.
 
-## 👉 Après votre fork, voir [Installation et lancement](\docs\INSTALL.md)
+## 👉 Après ton fork, voir [Installation et lancement](\docs\INSTALL.md)
 
 ## Les relectures
 
