@@ -26,6 +26,7 @@ Ouvert à tous, pour **apprendre à coder, s'améliorer** et **travailler en éq
 Tu ❤️ Python...? Rejoins-nous dans le chat en LIVE !
 
 [![Discord](https://img.shields.io/discord/1426641527748169833?label=Chat)](https://discord.com/channels/1426641527748169833/1426643295332995143)</a>
+
 </div>
 
 ## L'idée
@@ -42,9 +43,9 @@ Pas d'horaires, pas d'obligation. Tu contribues quand tu veux, autant que tu veu
 
 Personne ne sait tout ça au départ.
 
-1. **Crée un compte GH** (**G**it**H**ub) si tu n'en as pas.
-2. **Apprends le minimum de Git** : ***forker***, puis ***cloner*** un dépôt, créer une branche, faire un ***commit***, ouvrir une ***PR*** (**P**ull **R**equest). Le dépôt [first-contributions](https://github.com/firstcontributions/first-contributions) t'entraîne pas à pas (il existe en français).
-3. **Regarde les [***issues***](https://github.com/devhub-community-staff/collabot/issues)** ou ouvre-en une pour proposer une idée. Si tu prends une tâche, écris « je prends » dessus, pour que deux personnes ne fassent pas la même chose, ou alors, en connaissance de cause, et des co-contributeurs.
+1. **Crée un compte GH** (**G**it**H**ub) si tu n'en as pas déjà un.
+2. **Apprends le minimum de Git** : **_forker_**, puis **_cloner_** un dépôt, créer une branche, faire un **_commit_**, ouvrir une **_PR_** (**P**ull **R**equest). Le dépôt [first-contributions](https://github.com/firstcontributions/first-contributions/blob/main/docs/translations/README.fr.md) t'entraîne pas à pas (en français).
+3. **Regarde les [\***issues**\*](https://github.com/devhub-community-staff/collabot/issues)** ou ouvre-en une pour proposer une idée. Si tu prends une tâche, écris « je prends » dessus, pour que deux personnes ne fassent pas la même chose, ou alors, en connaissance de cause, et des co-contributeurs.
 4. **Bloqué ?** Pose ta question dans l'issue ou sur le [serveur Discord DevHub](https://discord.gg/9vHv5qhFVC). Aucune question n'est bête ici.
 
 ## Je sais déjà utiliser Git
@@ -55,7 +56,7 @@ Personne ne sait tout ça au départ.
 - Python avec [discord.py](https://discordpy.readthedocs.io/).
 - Une grosse évolution en tête ? Ouvre d'abord une issue pour en discuter.
 
-
+## 👉 Après votre fork, voir [Installation et lancement](\docs\INSTALL.md)
 
 ## Les relectures
 
@@ -70,8 +71,8 @@ Chaque PR est relue avant d'être fusionnée. Ce n'est pas un examen : on t'expl
 
 Un grand merci à tous ceux qui contribuent au projet !
 
-| Contributeur | Contribution |
-|---|---|
+| Contributeur                          | Contribution                                                                       |
+| ------------------------------------- | ---------------------------------------------------------------------------------- |
 | [MrLeMal](https://github.com/MrLeMal) | 🎉 Cog `welcome` — message de bienvenue automatiques lors de l'arrivée d'un membre |
 
 ## Ressources
