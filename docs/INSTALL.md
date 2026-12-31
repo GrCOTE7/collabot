@@ -120,4 +120,3 @@ docker compose down
 | Erreur `DISCORD_TOKEN manquant`                     | Vérifie que `.env` existe, est au même niveau que `pyproject.toml`, et contient une valeur non vide pour `DISCORD_TOKEN`.                                                                   |
 | Les commandes `/pong` ou `/hi` ne sont pas visibles | Si tu as renseigné `DISCORD_GUILD_ID`, les commandes ont été synchronisées uniquement sur ce serveur. Vide la variable pour une synchronisation globale (plus lente, mais multicommunauté). |
 | Le conteneur redémarre en boucle                    | Vérifie les logs avec `docker compose logs` — l'erreur la plus courante est un token Discord invalide.                                                                                      |
-
